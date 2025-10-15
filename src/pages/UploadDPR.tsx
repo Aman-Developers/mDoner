@@ -99,6 +99,7 @@ const UploadDPR: React.FC = () => {
       <div className="mb-6">
         <h1 className="text-2xl font-bold text-gray-900">{t('upload.title')}</h1>
         <p className="text-gray-600 mt-1">Upload and submit your DPR for automated quality assessment</p>
+        ⚠️ <strong>Note:</strong> Risk Assessment is generated after Analysis is done.
       </div>
 
       <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">

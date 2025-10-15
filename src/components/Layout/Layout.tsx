@@ -124,6 +124,16 @@ const Layout: React.FC = () => {
             ))}
           </nav>
 
+          {/* Risk Assessment Notice */}
+          <div className="px-4 py-3 border-t border-primary-700">
+            <div className="bg-primary-800/50 border border-primary-600 rounded-md p-3">
+              <p className="text-xs text-primary-200 leading-relaxed">
+                <span className="inline-block mr-1">ℹ️</span>
+                {t('navigation.riskAssessmentNote')}
+              </p>
+            </div>
+          </div>
+
           {/* Logout button */}
           <div className="px-2 py-4 border-t border-primary-700">
             <button
@@ -204,4 +214,4 @@ const Layout: React.FC = () => {
   );
 };
 
-export default Layout;
+export default Layout; 

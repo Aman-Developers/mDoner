@@ -23,6 +23,9 @@
     "warning": "Warning",
     "info": "Information"
   },
+  "navigation": {
+    "riskAssessmentNote": "Risk assessment is generated after the analysis phase is completed"
+  },
   "dashboard": {
     "title": "Dashboard",
     "welcome": "Welcome to MDoNER DPR Assessment System",
